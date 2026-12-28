@@ -189,4 +189,25 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://pchincoa.github.io/manufacturing-sourcing-website/es/solicitar-presupuesto/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pchincoa.github.io/manufacturing-sourcing-website/en/request-a-quote/"/>
   </url>
+  <url>
+    <loc>https://pchincoa.github.io/manufacturing-sourcing-website/en/industrial-machinery/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pchincoa.github.io/manufacturing-sourcing-website/en/industrial-machinery/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pchincoa.github.io/manufacturing-sourcing-website/de/industriemaschinen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pchincoa.github.io/manufacturing-sourcing-website/es/maquinaria-industrial/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pchincoa.github.io/manufacturing-sourcing-website/en/industrial-machinery/"/>
+  </url>
+  <url>
+    <loc>https://pchincoa.github.io/manufacturing-sourcing-website/de/industriemaschinen/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pchincoa.github.io/manufacturing-sourcing-website/en/industrial-machinery/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pchincoa.github.io/manufacturing-sourcing-website/de/industriemaschinen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pchincoa.github.io/manufacturing-sourcing-website/es/maquinaria-industrial/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pchincoa.github.io/manufacturing-sourcing-website/en/industrial-machinery/"/>
+  </url>
+  <url>
+    <loc>https://pchincoa.github.io/manufacturing-sourcing-website/es/maquinaria-industrial/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pchincoa.github.io/manufacturing-sourcing-website/en/industrial-machinery/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pchincoa.github.io/manufacturing-sourcing-website/de/industriemaschinen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pchincoa.github.io/manufacturing-sourcing-website/es/maquinaria-industrial/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pchincoa.github.io/manufacturing-sourcing-website/en/industrial-machinery/"/>
+  </url>
 </urlset>
